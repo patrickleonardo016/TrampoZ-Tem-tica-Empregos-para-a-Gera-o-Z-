@@ -10,12 +10,38 @@
         href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/menu.js"></script>
     <title>GoodPay</title>
 </head>
 
 <body>
     <header>
+        <section name="menu-lateral">
+            <div class="w3-sidebar w3-bar-block w3-card w3-animate-right" style="display:none;right:0;" id="rightMenu">
+                <img class="w3-image" src="./img/image_Pippit_202605262227 (1).png" alt="Logo do Menu">
+                <button onclick="closeRightMenu()" class="w3-bar-item w3-button w3-large">
+                    <i class="material-icons">double_arrow</i>
+                </button>
+                <hr>
+                <form class="w3-container">
+
+                    <label>E-mail</label>
+                    <input class="w3-input" type="text">
+
+                    <label>Senha</label>
+                    <input class="w3-input" type="password">
+
+                </form>
+                <button class="w3-button w3-block w3-teal" style="margin-top: 20px;">Login GoodPay</button>
+                <hr>
+                <a href="#" class="w3-bar-item w3-button">Cofigurações</a>
+                <a href="#" class="w3-bar-item w3-button">
+                    <i class="material-icons">exit_to_app</i>
+                </a>
+            </div>
+        </section>
         <section name="navbar" class="menu">
             <nav class="menu">
                 <ul class="menu">
@@ -36,8 +62,11 @@
                     <li>
                         <a href="#" onclick="document.getElementById('id03').style.display='block'">Notícias</a>
                     </li>
-                    <li style="float:right;">
+                    <li>
                         <a href="#" onclick="document.getElementById('id01').style.display='block'">Sobre Nós</a>
+                    </li>
+                    <li style="float: right;">
+                        <button class="w3-button w3-teal w3-xlarge w3-right" onclick="openRightMenu()">&#9776;</button>
                     </li>
                 </ul>
             </nav>
@@ -46,10 +75,10 @@
     <main>
         <section name="slide-banners">
             <div class="w3-content w3-display-container banner">
-                <img class="mySlides" src="./img/banner1.png" style="width: 100%;">
-                <img class="mySlides" src="./img/banner2.png" style="width: 100%;">
-                <img class="mySlides" src="./img/banner3.png" style="width: 100%;">
-                <img class="mySlides" src="./img/banner4.png" style="width: 100%;">
+                <img class="mySlides" src="./img/image_Pippit_202605262227 (2).png" style="width: 100%;">
+                <img class="mySlides" src="./img/image_Pippit_202605262227 (3).png" style="width: 100%;">
+                <img class="mySlides" src="./img/image_Pippit_202605262227 (4).png" style="width: 100%;">
+                <img class="mySlides" src="./img/image_Pippit_202605262227 (5).png" style="width: 100%;">
                 <div class="w3-center w3-container w3-section w3-large w3-text-white w3-display-bottommiddle"
                     style="width: 100%;">
                     <div class="w3-left w3-hover-text-khaki" onclick="plusDivs(-1)">&#10094;</div>
@@ -66,7 +95,7 @@
                 <div class="w3-container">
                     <div class="w3-card-4 w3-center goodpay-card">
                         <h2>Cashback</h2>
-                        <img src="./img/card1.png" style="width: 100%;">
+                        <img src="./img/image_Pippit_202605262227 (6).png "style="width: 100%;">
                         <div class="w3-container w3-center">
                             <p>
                                 Promoção: Volte para o jogo com cashback de crétitos ESG.
@@ -78,7 +107,7 @@
                 <div class="w3-container">
                     <div class="w3-card-4 w3-center goodpay-card">
                         <h2>Planeje Bem</h2>
-                        <img src="./img/card2.png" style="width: 100%;">
+                        <img src="./img/image_Pippit_202605262227 (7).png" style="width: 100%;">
                         <div class="w3-container w3-center">
                             <p>
                                 Planejamento para metas futuras com uso de
@@ -90,7 +119,7 @@
                 <div class="w3-container">
                     <div class="w3-card-4 w3-center goodpay-card">
                         <h2>ECO Pig</h2>
-                        <img src="./img/card3.png" style="width: 100%;">
+                        <img src="./img/image_Pippit_202605262227 (8).png" style="width: 100%;">
                         <div class="w3-container w3-center">
                             <p>Porquinho de ações para investimento em StartUp
                                 de Eco empresas lucrativas.
@@ -103,7 +132,7 @@
                 <div class="w3-container">
                     <div class="w3-card-4 w3-center goodpay-card">
                         <h2>App GoodPlan</h2>
-                        <img src="./img/card4.png" style="width: 100%;">
+                        <img src="./img/image_Pippit_202605262227 (9).png" style="width: 100%;">
                         <div class="w3-container w3-center">
                             <p>
                                 Planeje seus gastos com nosso
@@ -115,7 +144,7 @@
                 <div class="w3-container">
                     <div class="w3-card-4 w3-center goodpay-card">
                         <h2>Club Good</h2>
-                        <img src="./img/card5.png" style="width: 100%;">
+                        <img src="./img/image_Pippit_202605262227 (10).png" style="width: 100%;">
                         <div class="w3-container w3-center">
                             <p>
                                 Receba Créditos para gastar com
@@ -128,7 +157,7 @@
                 <div class="w3-container">
                     <div class="w3-card-4 w3-center goodpay-card">
                         <h2>Black Friday</h2>
-                        <img src="./img/card6.png" style="width: 100%;">
+                        <img src="./img/image_Pippit_202605262227 (11).png" style="width: 100%;">
                         <div class="w3-container w3-center">
                             <p>
                                 Em novembro os crétitos vem em dobro,
@@ -142,7 +171,7 @@
                 <div class="w3-container">
                     <div class="w3-card-4 w3-center goodpay-card">
                         <h2>Gaste com Bem</h2>
-                        <img src="./img/card7.png" style="width: 100%;">
+                        <img src="./img/image_Pippit_202605262227 (12).png" style="width: 100%;">
                         <div class="w3-container w3-center">
                             <p>
                                 Doe seus créditos para entidades que
@@ -154,7 +183,7 @@
                 <div class="w3-container">
                     <div class="w3-card-4 w3-center goodpay-card">
                         <h2>Pequenos Beneficios</h2>
-                        <img src="./img/card8.png" style="width: 100%;">
+                        <img src="./img/image_Pippit_202605262227.png" style="width: 100%;">
                         <div class="w3-container w3-center">
                             <p>
                                 Use o nosso cartão e ganhe pequenos
@@ -166,7 +195,7 @@
                 <div class="w3-container">
                     <div class="w3-card-4 w3-center goodpay-card">
                         <h2>Porquinho Verde</h2>
-                        <img src="./img/card9.png" style="width: 100%;">
+                        <img src="./img/image_Pippit_202605262227 (1).png" style="width: 100%;">
                         <div class="w3-container w3-center">
                             <p>
                                 Invista em créditos verdes e ganhe com ações e
@@ -182,119 +211,93 @@
                 <h1>FAQ - Dúvidas Frequêntes</h1>
                 <hr>
                 <button onclick="faqFunction('item1')" class="w3-button w3-block w3-green w3-left-align">
-                    O que é o GoodPay? Como faço para me cadastrar?
+                    O que a Geração Z mais valoriza em um emprego?
                 </button>
                 <div id="item1" class="w3-hide">
                     <span class="w3-block w3-left-align" style="padding: 5px;">
-                        Ao economizar com uso de creditos ESG, as empresas parceiras do GoodPay,
-                        geram créditos com uso consiênte ou redução de impostos
-                        estes dinheiro vira cashback para nossos assinantes que poderá
-                        reverter em benefícios ou utiliza-los em nossas redes de
-                        parceiros para gerar economia sustentavel, temos parceria com redes de
-                        agricultores sustentaveis, redes de emergia solar, Eco Barreiras
-                        reciclagem e remontagem de equipamentos e muito mais.
-                        O mundo onde tudo se transforma e ajuda.
+                        Flexibilidade e equilíbrio. Eles priorizam a saúde mental, o trabalho híbrido ou remoto e
+                        empresas com propósito real
                     </span>
                 </div>
                 <button onclick="faqFunction('item2')" class="w3-button w3-block w3-green w3-left-align">
-                    Como posso utilizar o meu cashback do GoodPay?
+                    Eles preferem trabalhar de casa ou no escritório?
                 </button>
                 <div id="item2" class="w3-hide">
                     <span class="w3-block w3-left-align" style="padding: 5px;">
-                        Seu cashback pode ser revertido em benefícios exclusivos na nossa plataforma ou utilizado
-                        como
-                        forma de pagamento na nossa rede de parceiros. Você pode usá-lo para comprar produtos de
-                        agricultores sustentáveis, abater custos com redes de energia solar ou consumir em qualquer
-                        estabelecimento credenciado que apoie a economia sustentável.
+                        O modelo híbrido é o favorito. Eles gostam da liberdade do home office, mas valorizam a
+                        socialização e a mentoria presencial.
                     </span>
                 </div>
                 <button onclick="faqFunction('item3')" class="w3-button w3-block w3-green w3-left-align">
-                    O que são os "Créditos ESG" e de onde vem o dinheiro do cashback?
+                    Como a Geração Z lida com a autoridade?
                 </button>
                 <div id="item3" class="w3-hide">
                     <span class="w3-block w3-left-align" style="padding: 5px;">
-                        A sigla ESG refere-se a práticas Ambientais, Sociais e de Governança. Quando nossas
-                        empresas
-                        parceiras adotam práticas sustentáveis, elas geram economia e redução de impostos. Parte
-                        desse
-                        valor que seria gasto pelas empresas é transformado no dinheiro (cashback) que volta
-                        para você,
-                        nossos assinantes, alimentando um ciclo de consumo consciente.
+                        Eles rejeitam a hierarquia rígida. Buscam líderes que atuem como mentores, sejam acessíveis e
+                        aceitem feedbacks bilaterais.
                     </span>
                 </div>
                 <button onclick="faqFunction('item4')" class="w3-button w3-block w3-green w3-left-align">
-                    Quais tipos de negócios fazem parte da rede de parceiros do GoodPay?
+                    Por que eles mudam de emprego tão rápido?
                 </button>
                 <div id="item4" class="w3-hide">
                     <span class="w3-block w3-left-align" style="padding: 5px;">
-                        Nossa rede é formada por empresas e iniciativas que pensam no amanhã. Isso inclui
-                        agricultores
-                        focados em produção orgânica e sustentável, fornecedores de energia limpa (solar),
-                        projetos de
-                        preservação como as Eco Barreiras, e centros de reciclagem e remontagem de
-                        equipamentos.
+                        Por falta de crescimento ou desalinhamento cultural. Se sentirem que estão estagnados ou em um
+                        ambiente tóxico, eles saem.
                     </span>
                 </div>
                 <button onclick="faqFunction('item5')" class="w3-button w3-block w3-green w3-left-align">
-                    O que são as "Eco Barreiras" apoiadas pelo GoodPay?
+                    Qual é o canal de comunicação preferido deles no trabalho?
                 </button>
                 <div id="item5" class="w3-hide">
                     <span class="w3-block w3-left-align" style="padding: 5px;">
-                        As Eco Barreiras são estruturas instaladas em rios e córregos para conter e recolher o lixo
-                        flutuante antes que chegue aos oceanos. Ao utilizar o GoodPay, você ajuda a financiar direta e
-                        indiretamente a manutenção e criação dessas barreiras, promovendo a limpeza das nossas águas.
+                        Mensagens instantâneas e ferramentas visuais. Eles preferem Slack, Teams e WhatsApp a e-mails
+                        longos ou reuniões desnecessárias.
                     </span>
                 </div>
                 <button onclick="faqFunction('item6')" class="w3-button w3-block w3-green w3-left-align">
-                    Como o GoodPay atua na reciclagem e remontagem de equipamentos?
+                    Como eles encaram as horas extras?
                 </button>
                 <div id="item6" class="w3-hide">
                     <span class="w3-block w3-left-align" style="padding: 5px;">
-                        Temos parcerias com cooperativas e empresas de tecnologia sustentável que recolhem equipamentos
-                        eletrônicos descartados. Eles realizam a reciclagem adequada dos materiais ou a remontagem de
-                        novas máquinas a partir de peças usadas, reduzindo o lixo eletrônico (e-waste) e promovendo a
-                        inclusão digital.
+                        Eles estabelecem limites firmes. Valorizam a produtividade na jornada regular e evitam
+                        sacrificar a vida pessoal pelo trabalho.
                     </span>
                 </div>
                 <button onclick="faqFunction('item7')" class="w3-button w3-block w3-green w3-left-align">
-                    Existe algum custo ou mensalidade para me tornar um assinante?
+                    O que os atrai em um processo seletivo?
                 </button>
                 <div id="item7" class="w3-hide">
                     <span class="w3-block w3-left-align" style="padding: 5px;">
-                        O cadastro básico no GoodPay é gratuito! Nosso maior objetivo é criar uma rede forte e engajada
-                        na economia sustentável. Podem existir planos de assinatura premium com benefícios maximizados
-                        no futuro, mas a participação na nossa rede de transformação é aberta a todos.
+                        Agilidade e transparência. Processos longos, burocráticos ou sem retorno rápido fazem com que
+                        eles desistam da vaga.
                     </span>
                 </div>
                 <button onclick="faqFunction('item8')" class="w3-button w3-block w3-green w3-left-align">
-                    Posso usar meu cashback para fazer doações?
+                    Qual é o maior medo dessa geração na carreira?
                 </button>
                 <div id="item8" class="w3-hide">
                     <span class="w3-block w3-left-align" style="padding: 5px;">
-                        Com certeza! Fiel ao nosso lema "O mundo onde tudo se transforma e ajuda", você pode destinar
-                        parte ou a totalidade do seu cashback diretamente para ONGs e projetos ambientais parceiros
-                        cadastrados na nossa plataforma, multiplicando o impacto positivo das suas ações.
+                        A estagnação e o esgotamento (burnout). Eles temem perder a saúde mental ou ficar presos em
+                        funções sem aprendizado.
                     </span>
                 </div>
                 <button onclick="faqFunction('item9')" class="w3-button w3-block w3-green w3-left-align">
-                    Minha empresa adota práticas sustentáveis. Como faço para ser parceira do GoodPay?
+                    Como a inteligência artificial afeta a visão deles sobre o futuro?
                 </button>
                 <div id="item9" class="w3-hide">
                     <span class="w3-block w3-left-align" style="padding: 5px;">
-                        Ficamos felizes com o interesse! Empresas que possuem práticas de uso consciente de recursos e
-                        alinhamento ESG podem se inscrever na nossa aba "Para Empresas". Nossa equipe fará uma avaliação
-                        e ajudará a integrar seu negócio à nossa rede, permitindo que você ofereça benefícios e receba
-                        clientes da nossa comunidade.
+                        Eles a veem como aliada. São nativos digitais e usam a IA para automatizar tarefas cotidianas e
+                        focar na parte estratégica.
                     </span>
                 </div>
                 <button onclick="faqFunction('item10')" class="w3-button w3-block w3-green w3-left-align">
-                    Como faço para acompanhar meu saldo e o impacto sustentável que estou gerando?
+                    O salário ainda é decisivo para eles?
                 </button>
                 <div id="item10" class="w3-hide">
                     <span class="w3-block w3-left-align" style="padding: 5px;">
-                        Através do seu painel de controle logado no site ou no nosso aplicativo. Lá, você visualiza de
-                        forma transparente o seu saldo em reais disponível para uso e um relatório mostrando os setores
-                        sustentáveis que você apoiou com as suas movimentações financeiras.
+                        Sim, o salário é essencial para a estabilidade. Porém, um salário alto não compensa um ambiente
+                        de trabalho ruim.
                     </span>
                 </div>
                 <hr>
